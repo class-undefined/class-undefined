@@ -1,19 +1,17 @@
-### Hi there 👋
-- 🌱 I’m currently learning ...
-- ⚡ Fear can be expelled with knowledge.
-- 📖 Welcome to my blog: [https://class-undefined.cn/](https://class-undefined.cn/)
-<img src="https://visitor-badge.laobi.icu/badge?page_id=class-undefined" width="0" height="0"/>
-<div>
-  <a href="https://leetcode.cn/u/class-undefined/" target="_blank">
-  <img src="https://leetcard.jacoblin.cool/class-undefined?site=cn&theme=light,dark&ext=activity" />
-  
-  </a>
-</div>
-<div style="display:flex;justify-content:space-around;">
-  <img height="170px" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=class-undefined&theme=buefy&show_icons=true" />
-  <img height="170px" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=class-undefined&layout=compact&langs_count=8&hide=html,css,scss" />
-</div>
+# class-undefined
 
-<div align="center"><img src="https://raw.githubusercontent.com/class-undefined/class-undefined/master/profile-3d-contrib/profile-green-animate.svg"></div>
-<div align="center"><img src="https://raw.githubusercontent.com/class-undefined/class-undefined/output/github-contribution-grid-snake.svg" ></div>
+Entered IC from software engineering. Working on EDA infrastructure, graphics kernels, and toolchains.
 
+- **Graphics Kernel** — Web and desktop rendering & editing kernels for million-primitive IC designs ([vs.tedbrain.com](https://vs.tedbrain.com), [openic.tech](https://openic.tech/))
+- **Netlist & EDA Bridge** — Spectre / auCdl parsing, programmatic circuit codegen, and OpenAccess / SKILL Virtuoso integration
+- **Languages** — Rust / WASM, TypeScript, Python, Cadence SKILL
+
+Website: [class-undefined.cn](https://class-undefined.cn)
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/class-undefined/class-undefined/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/class-undefined/class-undefined/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/class-undefined/class-undefined/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
