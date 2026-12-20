@@ -1,12 +1,15 @@
-# class-undefined
+<pre>
+<b>class-undefined</b>
+Entered IC from software engineering.
+Working on EDA infrastructure, graphics kernels, and toolchains.
 
-Entered IC from software engineering. Working on EDA infrastructure, graphics kernels, and toolchains.
-
-- **Graphics Kernel** — Web and desktop rendering & editing kernels for million-primitive IC designs ([vs.tedbrain.com](https://vs.tedbrain.com), [openic.tech](https://openic.tech/))
-- **Netlist & EDA Bridge** — Spectre / auCdl parsing, programmatic circuit codegen, and OpenAccess / SKILL Virtuoso integration
-- **Languages** — Rust / WASM, TypeScript, Python, Cadence SKILL
-
-Website: [class-undefined.cn](https://class-undefined.cn)
+graphics  High-performance Web/desktop rendering &amp; editing kernels
+          for million-primitive IC designs (<a href="https://vs.tedbrain.com">vs.tedbrain.com</a>, <a href="https://openic.tech/">openic.tech</a>)
+eda       Spectre / auCdl parsing, programmatic circuit codegen,
+          OpenAccess &amp; SKILL Virtuoso integration
+stack     Rust / WASM · TypeScript · Python · Cadence SKILL
+web       <a href="https://class-undefined.cn">class-undefined.cn</a>
+</pre>
 
 <div align="center">
   <picture>
