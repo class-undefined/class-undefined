@@ -8,7 +8,7 @@ graphics  High-performance Web/desktop rendering &amp; editing kernels
 eda       Spectre / auCdl parsing, programmatic circuit codegen,
           OpenAccess &amp; SKILL Virtuoso integration
 stack     Rust / WASM · TypeScript · Python · Cadence SKILL
-web       <a href="https://class-undefined.cn">class-undefined.cn</a>
+web       <a href="https://class-undefined.cn/?utm_source=github&amp;utm_medium=readme">class-undefined.cn</a>
 </pre>
 
 <div align="center">
@@ -18,3 +18,5 @@ web       <a href="https://class-undefined.cn">class-undefined.cn</a>
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/class-undefined/class-undefined/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
+
+<img src="https://class-undefined.cn/_m/gh.svg" alt="" width="1" height="1" />
